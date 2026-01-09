@@ -1,0 +1,8 @@
+1. Why must hooks be called at the top level?
+To ensure React calls hooks in the same order on every render.
+
+2. Why can’t hooks be called inside loops or conditions?
+Because conditional calls break hook order consistency.
+
+3. What does useState return?
+An array containing the current state value and a function to update it.

@@ -1,0 +1,11 @@
+5 LINES:
+
+1. State moved from this.state to useState.
+
+2. this.setState was replaced with the setter function.
+
+3. No this keyword is needed in function components.
+
+4. Logic became shorter and more readable.
+
+5. Lifecycle handling is simplified using hooks.
